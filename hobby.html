@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verundo</title>
+</head>
+<style>
+/* BODY 1*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY2*/
+body {
+    background: rgb(24, 24, 24);
+    animation: fadeIn 0.5s ease;
+}
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to {opacity: 1; }
+    }
+
+/* BOX OF NAV BAR*/
+.header {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 2px 10px; color: rgb(24, 24, 24);
+}
+
+/* MAIN NAVBAR */
+.navbar {
+    max-width: 1200px;
+    height: 80px;
+    margin: auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* IMAGE OF LOGO */
+.logo img {
+    width: 70px;
+    height: 70px;
+}
+
+/* NAV TEXT */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+/* NAV TEXT2 */
+.nav-link {
+    display: inline-block;
+    color: #e2e8f0;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+/* NAV TEXT TRANSITION */
+.nav-menu a:hover {
+    position: relative;
+    text-decoration: none;
+    color: rgb(0, 35, 99);
+
+    transition: all 0.5s ease-in-out;
+}
+
+/* SHAPE BESIDE TEXT */
+.shape {
+    top: 70px;
+    right: 8%;
+
+    width: 180px;
+    height: 1400px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+        
+    position: absolute;
+    z-index: -1;
+    margin-left: 1100px;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+/* FOOTER UNDER CONTENTS */
+.footer {
+    border-top: 1px solid #1e3a8a;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    margin-top: 1800px;
+}
+
+/* FOOTER TEXT */
+.footer p {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+/** WATCHING MOVIE **/
+.collage-pad1 {
+    position: absolute;
+    top: 300px;
+    left: 400px;
+    width: 300px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+.image-collage1 {
+    width: 100%;
+}
+
+.collage-header1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.collage-par1 {
+    color: white;
+    font-family: monospace;
+}
+
+/** PLAYING GUITAR **/
+.collage-pad2 {
+    position: absolute;
+    top: 300px;
+    left: 800px;
+    width: 300px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 15px;
+    
+    text-align: center;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+.image-collage2 {
+    width: 100%;
+}
+
+.collage-header2 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.collage-par2 {
+    color: white;
+    font-family: monospace;
+}
+
+/** PLAYING ONLINE GAMES **/
+.collage-pad3 {
+    position: absolute;
+    top: 300px;
+    left: 1200px;
+    width: 300px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 15px;
+    padding-bottom: 23px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+.image-collage3 {
+    width: 100%;
+}
+
+.collage-header3 {
+    font-size: large;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-bottom: 5px;
+}
+
+.collage-par3 {
+    color: white;
+    font-family: monospace;
+}
+
+/** JJRONS'S HOBBY HEADER **/
+.header-jjron {
+    position: absolute;
+    top: 190px;
+    left: 800px;
+    color: white;
+    text-shadow: 0 15px 20px black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: larger;
+}
+
+/** WATCHING K-DRAMA **/
+.collage-pad4 {
+    position: absolute;
+    top: 1200px;
+    left: 400px;
+    width: 300px;
+    background: linear-gradient(
+        168deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 15px;
+    margin-bottom: 100px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+.image-collage4 {
+    width: 100%;
+}
+
+.collage-header4 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+}
+
+.collage-par4 {
+    color: white;
+    font-family: monospace;
+}
+
+/** RESISTANCE TRAINING **/
+.collage-pad5 {
+    position: absolute;
+    top: 1200px;
+    left: 800px;
+    width: 300px;
+    background: linear-gradient(
+        168deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 15px;
+    margin-bottom: 100px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+.image-collage5 {
+    width: 100%;
+}
+
+.collage-header5 {
+    font-size: larger;
+    margin-bottom: 5px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.collage-par5 {
+    color: white;
+    font-family: monospace;
+}
+
+/** LISTENING TO MUSIC **/
+.collage-pad6 {
+    position: absolute;
+    top: 1200px;
+    left: 1200px;
+    width: 300px;
+    background: linear-gradient(
+        168deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 15px;
+    margin-bottom: 100px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+.image-collage6 {
+    width: 100%;
+}
+
+.collage-header6 {
+    font-size: larger;
+    margin-bottom: 5px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.collage-par6 {
+    color: white;
+    font-family: monospace;
+}
+
+/** ANDREI'S HOBBY HEADER **/
+.header-andrei {
+    position: absolute;
+    top: 1100px;
+    left: 800px;
+    color: white;
+    text-shadow: 0 15px 20px black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: larger;
+}
+
+/** SOCIAL MEDIA LINK **/
+.facebook-link {
+    position: absolute;
+    margin-top: 1760px;
+    margin-left: 990px;
+    opacity: 90%;
+}
+
+.facebook-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.instagram-link {
+    position: absolute;
+    margin-top: 1760px;
+    margin-left: 1030px;
+    opacity: 90%;
+}
+
+.instagram-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.gmail-link {
+    position: absolute;
+    margin-top: 1758px;
+    margin-left: 1065px;
+    opacity: 90%;
+}
+
+.gmail-link:hover {
+    width: 50px;
+    height: 35px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+</style>
+<body>
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="verundo.png" alt="Website Logo">
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+              <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link active">ABOUT</a></li>
+                <li><a href="hobby.html" class="nav-link">HOBBY</a></li>
+                <li><a href="goal.html" class="nav-link">GOAL</a></li>
+                <li><a href="skills.html" class="nav-link">SKILLS</a></li>
+              </ul>
+            </nav>
+          </header>
+          <main>
+            <!-- SHAPE -->
+             <div class="shape"></div>
+
+             <!-- JJRON'S HOBBY -->
+             <div class="header-jjron">
+                <h1>JJRON'S HOBBY</h1>
+             </div>
+
+             <div class="collage-pad1">
+                <img src="verundojjron_hobby1.png" class="image-collage1">
+                <h2 class="collage-header1">WATCHING MOVIE</h2>
+                <p class="collage-par1">I love watching movies because I can explore different stories and experiences. These hobbies make my free time more enjoyable.</p>
+             </div>
+
+             <div class="collage-pad2">
+                <img src="verundojjron_hobby2.png" class="image-collage2">
+                <h2 class="collage-header2">PLAYING GUITAR</h2>
+                <p class="collage-par2">During my free time, I enjoy playing the guitar. It allows me to express my thoughts and feelings through music.</p>
+             </div>
+
+             <div class="collage-pad3">
+                <img src="verundojjron_hobby3.png" class="image-collage3">
+                <h2 class="collage-header3">PLAYING ONLINE GAMES</h2>
+                <p class="collage-par3">It gives me entertainment and helps me relax, especially after a busy day. I also enjoy playing with my friends.</p>
+             </div>
+
+             <br>
+             <br>
+             <br>
+             <br>
+
+             <!-- ANDREI'S HOBBY -->
+             <div class="header-andrei">
+                <h1>ANDREI'S HOBBY</h1>
+             </div>
+
+             <div class="collage-pad4">
+                <img src="verundoandrei_hobby4.png" class="image-collage4">
+                <h2 class="collage-header4">WATCHING K-DRAMA</h2>
+                <p class="collage-par4">I enjoy watching them because I like their stories, characters, and romantic scenes. They also make me happy and entertained.</p>
+             </div>
+
+             <div class="collage-pad5">
+                <img src="verundoandrei_hobby5.png" class="image-collage5">
+                <h2 class="collage-header5">RESISTANCE TRAINING</h2>
+                <p class="collage-par5">I enjoy exercising because it helps me stay healthy, become stronger, and improve my body. It also helps me feel more confident.</p>
+             </div>
+
+             <div class="collage-pad6">
+                <img src="verundoandrei_hobby6.png" class="image-collage6">
+                <h2 class="collage-header6">LISTENING TO MUSIC</h2>
+                <p class="collage-par6">Music helps me relax, especially when I feel tired or bored. I like listening to different songs because they can improve my mood.</p>
+             </div>
+
+             <div>
+
+        <!-- SOCIAL MEDIA LINKS -->
+      <a href="https://www.facebook.com/m1.unico9" target="_blank">
+      <img src="facebook.png" width="30" class="facebook-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://www.instagram.com/m1.unico9/?hl=en" target="_blank">
+      <img src="instagram.png" width="30" class="instagram-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
+      <img src="gmail.png" width="47" class="gmail-link">
+      </a>
+    </div>
+          </main>
+
+          <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Verundo. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

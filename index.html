@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verundo</title>
+</head>
+<style>
+/* BODY 1*/
+* {
+    margin: 0 auto;
+    max-width: auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY2*/
+body {
+    background: rgb(24, 24, 24);
+    animation: fadeIn 0.5s ease;
+}
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to {opacity: 1; }
+    }
+
+/* BOX OF NAV BAR*/
+.header {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 2px 10px; color: rgb(24, 24, 24);
+}
+
+/* MAIN NAVBAR */
+.navbar {
+    max-width: 1200px;
+    height: 80px;
+    margin: auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* IMAGE OF LOGO */
+.logo img {
+    position: absolute;
+    left: 495px;
+    width: 70px;
+    height: 70px;
+}
+
+/* NAV TEXT */
+.nav-menu {
+    position: absolute;
+    display: flex;
+    right: 500px;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+/* NAV TEXT2 */
+.nav-link {
+    display: inline-block;
+    color: #e2e8f0;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+/* NAV TEXT TRANSITION */
+.nav-menu a:hover {
+    position: relative;
+    text-decoration: none;
+    color: rgb(0, 35, 99);
+
+    transition: all 0.5s ease-in-out;
+}
+
+/* WELCOME TEXT */
+h1 {
+    color: #ffffff;
+    font-size: 80px;
+    margin-top: 100px;
+    margin-left: 400px;
+    font-weight: 1000px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+/* INFO TEXT */
+p {
+    color: #ffffff;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 400px;
+    margin-right: 600px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* SHAPE BESIDE TEXT */
+.shape {
+    top: 70px;
+    right: 8%;
+
+    width: 180px;
+    height: 700px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+        
+    position: absolute;
+    z-index: -1;
+    margin-left: 1100px;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+/* GET STARTED BUTTON */
+.get-started {
+    padding: 15px 30px;
+    background: linear-gradient(
+        135deg,
+        #1e3a8a,
+        #172554
+    );
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bolder;
+    border: none;
+    border-radius: 15px;
+    margin-left: 405px;
+    margin-top: 30px;
+    display: table;
+    box-shadow: 0 0 15px #9b9b9b;
+}
+
+/* BUTTON TRANSITION */
+.get-started:hover {
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+/* FOOTER UNDER CONTENTS */
+.footer {
+    position: absolute;
+    border-top: 1px solid #1e3a8a;
+    text-align: center;
+    padding: 20px;
+    max-width: 100%;
+    width: 100%;
+    margin-top: 135px;
+}
+
+/* FOOTER TEXT */
+.footer p {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+/** ANDREI'S PROFILE **/
+.intro1 {
+    background: linear-gradient(
+        210deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 10px;
+    margin-left: 400px;
+    margin-top: 70px;
+    margin-right: 700px;
+    border-radius: 9px;
+    box-shadow: 0 5px 20px black;
+    opacity: 90%;
+}
+
+.verundo-img1 {
+    float: left;
+    margin-right: 15px;
+    box-shadow: 0 5px 15px black;
+}
+
+.intro1::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/** ANDREI'S PROFILE PARAGRAPH **/
+.par-1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/** ANDREI'S PROFILE HEADER **/
+.h2-1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+/** JJRON'S PROFILE **/
+.intro2 {
+    background: linear-gradient(
+        168deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+    
+    padding: 10px;
+    margin-left: 400px;
+    margin-top: 70px;
+    margin-right: 700px;
+    border-radius: 9px;
+    box-shadow: 0 5px 20px black;
+    opacity: 90%;
+}
+
+.verundo-img2 {
+    float: left;
+    margin-right: 15px;
+    box-shadow: 0 5px 15px black;
+}
+
+.intro2::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/** JJRON'S PROFILE PARAGRAPH **/
+.par-2 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/** JJRON'S PROFILE HEADER **/
+.h2-2 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+/** SOCIAL MEDIA LINK **/
+.facebook-link {
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 990px;
+    opacity: 90%;
+}
+
+.facebook-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.instagram-link {
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 1030px;
+    opacity: 90%;
+}
+
+.instagram-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.gmail-link {
+    position: absolute;
+    margin-top: 98px;
+    margin-left: 1065px;
+    opacity: 90%;
+}
+
+.gmail-link:hover {
+    width: 50px;
+    height: 35px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+</style>
+<body>
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <a href="index.html" target="_blank" class="logo">
+                <img src="verundo.png" alt="Website Logo">
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link active">ABOUT</a></li>
+                <li><a href="hobby.html" class="nav-link">HOBBY</a></li>
+                <li><a href="goal.html" class="nav-link">GOAL</a></li>
+                <li><a href="skills.html" class="nav-link">SKILLS</a></li>
+            </ul>
+        </nav>
+    </header> 
+<main>
+    <!-- SHAPE -->
+    <div class="shape"></div>
+
+    <!-- WELCOME TEXT -->
+    <h1>WELCOME!</h1>
+    <p>Welcome to our website! We are happy to have you here. This website is made by the two of us for our CSS 4 project. We created this website to share our ideas, creativity, and what we have learned about making websites. Feel free to explore and enjoy the different pages. We hope you like our work. Thank you for visiting!</p>
+    <a href="about.html" class="get-started">
+         Get Started
+    </a>
+    <!-- ANDREI'S PROFILE -->
+    <div class="intro1">
+        <img class="verundo-img1" src="verundo_andrei1.png" alt="andrei1" width="100" height="100">
+        <div class="h2-2">JOHN ANDREI SEGISMUNDO</div>
+        <br>
+        <div class="par-2">I am a student from ICT - 12 Jeremiah. I am a simple student who loves learning new things and improving my skills.</div>
+    </div>
+
+    <!-- JJRON'S PROFILE -->
+    <div class="intro2">
+        <img class="verundo-img2" src="verundo_jjron1.png" alt="jjron1" width="100" height="100">
+        <div class="h2-1">JJRON VERUNQUE</div>
+        <br>
+        <div class="par-2">I am a student from ICT - 12 Jeremiah. I enjoy discovering how things work, especially when it comes to computers and coding.</div>
+    </div>
+     
+    <!-- SOCIAL MEDIA LINKS -->
+    <div>
+      <a href="https://www.facebook.com/Johnandrei241" target="_blank">
+      <img src="facebook.png" width="30" class="facebook-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://www.instagram.com/dreiii_.1/" target="_blank">
+      <img src="instagram.png" width="30" class="instagram-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
+      <img src="gmail.png" width="47" class="gmail-link">
+      </a>
+    </div>
+    
+</main>
+        <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Verundo. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

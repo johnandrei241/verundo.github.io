@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verundo</title>
+</head>
+<style>
+/* BODY 1*/
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY2*/
+body {
+    background: rgb(24, 24, 24);
+    animation: fadeIn 0.5s ease;
+}
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to {opacity: 1; }
+    }
+
+/* BOX OF NAV BAR*/
+.header {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 2px 10px; color: rgb(24, 24, 24);
+}
+
+/* MAIN NAVBAR */
+.navbar {
+    max-width: 1200px;
+    height: 80px;
+    margin: auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* IMAGE OF LOGO */
+.logo img {
+    position: absolute;
+    left: 495px;
+    width: 70px;
+    height: 70px;
+}
+
+/* NAV TEXT */
+.nav-menu {
+    position: absolute;
+    display: flex;
+    right: 500px;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+/* NAV TEXT2 */
+.nav-link {
+    display: inline-block;
+    color: #e2e8f0;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+/* NAV TEXT TRANSITION */
+.nav-menu a:hover {
+    position: relative;
+    text-decoration: none;
+    color: rgb(0, 35, 99);
+
+    transition: all 0.5s ease-in-out;
+}
+
+/* SHAPE BESIDE TEXT */
+.shape {
+    top: 70px;
+    right: 8%;
+
+    width: 180px;
+    height: 700px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+        
+    position: absolute;
+    z-index: -1;
+    margin-left: 1100px;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+/* FOOTER UNDER CONTENTS */
+.footer {
+    position: absolute;
+    border-top: 1px solid #1e3a8a;
+    text-align: center;
+    padding: 20px;
+    max-width: 100%;
+    width: 100%;
+    margin-top: 950px;
+}
+
+/* FOOTER TEXT */
+.footer p {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+/** JJRON'S GOAL **/
+.goal-jjron1 {
+    position: absolute;
+    z-index: 1;
+    top: 200px;
+    left: 500px;
+    width: 900px;
+    padding: 10px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 15px;
+    box-shadow: 0 15px 20px black;
+}
+
+.goal-header1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    padding-bottom: 15px;
+}
+.goal-par1 {
+    color: white;
+    font-family: monospace;
+    font-size: larger;
+}
+
+/** ANDREI'S GOAL **/
+.goal-andrei2 {
+    position: absolute;
+    z-index: 0;
+    top: 580px;
+    left: 500px;
+    width: 900px;
+    padding: 10px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 15px;
+    box-shadow: 0 15px 20px black;
+}
+
+.goal-header2 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    padding-bottom: 15px;
+}
+.goal-par2 {
+    color: white;
+    font-family: monospace;
+    font-size: larger;
+}
+
+/** DESIGN IMAGE **/
+.goal1 {
+    position: absolute;
+    z-index: 0;
+    width: 400px;
+    top: 170px;
+    left: 1270px;
+
+    filter: drop-shadow(0 10px 15px black);
+}
+
+.goal2 {
+    position: absolute;
+    z-index: 1;
+    width: 400px;
+    top: 610px;
+    left: 250px;
+
+    filter: drop-shadow(0 10px 15px black);
+}
+
+/** SOCIAL MEDIA LINKS **/
+.facebook-link {
+    position: absolute;
+    margin-top: 910px;
+    margin-left: 990px;
+    opacity: 90%;
+}
+
+.facebook-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.instagram-link {
+    position: absolute;
+    margin-top: 910px;
+    margin-left: 1030px;
+    opacity: 90%;
+}
+
+.instagram-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.gmail-link {
+    position: absolute;
+    margin-top: 908px;
+    margin-left: 1065px;
+    opacity: 90%;
+}
+
+.gmail-link:hover {
+    width: 50px;
+    height: 35px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+</style>
+<body>
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="verundo.png" alt="Website Logo">
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link active">ABOUT</a></li>
+                <li><a href="hobby.html" class="nav-link">HOBBY</a></li>
+                <li><a href="goal.html" class="nav-link">GOAL</a></li>
+                <li><a href="skills.html" class="nav-link">SKILLS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <!-- SHAPE -->
+    <div class="shape"></div>
+
+    <!-- JJRON'S GOAL -->
+    <div class="goal-jjron1">
+        <h2 class="goal-header1">JJRON'S GOAL IN LIFE</h2>
+        <p class="goal-par1">My goal in life is to become successful, finish my studies, and build a stable future for myself and my family. I want to pursue a career where I can use my knowledge and skills, especially in the field of technology. I also want to become financially independent, experience new things, and achieve the dreams I have set for myself. I know that reaching these goals will not be easy, but I am willing to face challenges, learn from my mistakes, and remain determined.
+            <br>
+            <br>
+            Aside from achieving success, I also want to make my family proud and give them a better life. I want to repay their love, support, and sacrifices by working hard and becoming a responsible person. I believe that every small step I take today will help me reach a better future. No matter how difficult life becomes, I will continue to believe in myself, stay focused on my goals, and never give up on my dreams.
+        </p>
+    </div>
+
+    <!-- ANDREI'S GOAL -->
+    <div class="goal-andrei2">
+        <h2 class="goal-header2">ANDREI'S GOAL IN LIFE</h2>
+        <p class="goal-par2">My goal in life is to finish my studies and have a good job that I really enjoy. I want to earn a lot of money so I can give back to my family and provide the things my parents want and need. I want to help them and make their lives easier because they have worked hard and made many sacrifices for me. I also want to have a comfortable life and be able to buy the things I have always dreamed of.
+            <br>
+            <br>
+            I know that reaching my goals will not be easy, but I am willing to work hard and do my best. I want to become successful, have my own house, and experience many new things in life. Most of all, I want to make my parents proud and give them a happy and comfortable life. I will continue to study, learn from my mistakes, and never give up on my dreams.
+        </p>
+    </div>
+
+    <!-- DESIGN IMAGE -->
+    <div class="goal-1">
+        <img src="goal1.png" class="goal1">
+    </div>
+
+    <div class="goal-2">
+        <img src="goal2.png" class="goal2">
+    </div>
+
+    <!-- SOCIAL MEDIA LINKS -->
+    <div>
+      <a href="https://www.facebook.com/m1.unico9" target="_blank">
+      <img src="facebook.png" width="30" class="facebook-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://www.instagram.com/m1.unico9/?hl=en" target="_blank">
+      <img src="instagram.png" width="30" class="instagram-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
+      <img src="gmail.png" width="47" class="gmail-link">
+      </a>
+    </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Verundo. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

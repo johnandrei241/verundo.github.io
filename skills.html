@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verundo</title>
+</head>
+<style>
+/* BODY 1*/
+* {
+    margin: 0 auto;
+    max-width: auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY2*/
+body {
+    background: rgb(24, 24, 24);
+    animation: fadeIn 0.5s ease;
+}
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to {opacity: 1; }
+    }
+
+/* BOX OF NAV BAR*/
+.header {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 2px 10px; color: rgb(24, 24, 24);
+}
+
+/* MAIN NAVBAR */
+.navbar {
+    max-width: 1200px;
+    height: 80px;
+    margin: auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* IMAGE OF LOGO */
+.logo img {
+    position: absolute;
+    left: 495px;
+    width: 70px;
+    height: 70px;
+}
+
+/* NAV TEXT */
+.nav-menu {
+    position: absolute;
+    display: flex;
+    right: 500px;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+/* NAV TEXT2 */
+.nav-link {
+    display: inline-block;
+    color: #e2e8f0;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+/* NAV TEXT TRANSITION */
+.nav-menu a:hover {
+    position: relative;
+    text-decoration: none;
+    color: rgb(0, 35, 99);
+
+    transition: all 0.5s ease-in-out;
+}
+
+/* SHAPE BESIDE TEXT */
+.shape {
+    top: 70px;
+    right: 8%;
+
+    width: 180px;
+    height: 1400px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+        
+    position: absolute;
+    z-index: -1;
+    margin-left: 1100px;
+    box-shadow: 0 10px 20px black;
+}
+
+/* FOOTER UNDER CONTENTS */
+.footer {
+    position: absolute;
+    border-top: 1px solid #1e3a8a;
+    text-align: center;
+    padding: 20px;
+    max-width: 100%;
+    width: 100%;
+    margin-top: 2000px;
+}
+
+/* FOOTER TEXT */
+.footer p {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+/** ANDREI'S SKILLS **/
+.editing-pad1 {
+    position: absolute;
+    z-index: 1;
+    top: 300px;
+    left: 200px;
+    width: 500px;
+    padding: 15px;
+    background: linear-gradient(
+        260deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 20px;
+    box-shadow: 0 15px 30px black;
+
+}
+
+.editing-andrei1 {
+    float: left;
+    width: 100px;
+}
+
+.editing-header1 {
+    color: white;
+    padding-bottom: 10px;
+}
+
+.editing-par1 {
+    color: white;
+    font-family: monospace;
+    font-size: large;
+}
+
+/** ANDREI'S SKILLS **/
+.editing-pad2 {
+    position: absolute;
+    z-index: 0;
+    top: 300px;
+    left: 600px;
+    width: 500px;
+    padding: 15px;
+    background: linear-gradient(
+        260deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 20px;
+    box-shadow: 0 15px 20px black;
+
+}
+
+.editing-pad2:hover {
+    position: absolute;
+    left: 700px;
+    transition: ease-out 0.5s;
+    
+}
+
+.photo-andrei2 {
+    float: left;
+    width: 100px;
+    padding-bottom: 20px;
+}
+
+.photo-header2 {
+    color: white;
+    padding-bottom: 10px;
+}
+
+.photo-par2 {
+    color: white;
+    font-family: monospace;
+    font-size: large;
+}
+
+/** ANDREI'S SKILLS **/
+.editing-pad3 {
+    position: absolute;
+    z-index: -1;
+    top: 300px;
+    left: 997px;
+    width: 600px;
+    padding: 15px;
+    background: linear-gradient(
+        260deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 20px;
+    box-shadow: 0 15px 20px black;
+
+}
+
+.editing-pad3:hover {
+    position: absolute;
+    left: 1100px;
+    transition: ease-out 0.5s;
+    
+}
+
+.collaboration-andrei3 {
+    float: left;
+    width: 100px;
+    padding-bottom: 15px;
+}
+
+.collaboration-header3 {
+    color: white;
+    padding-bottom: 10px;
+}
+
+.collaboration-par3 {
+    color: white;
+    font-family: monospace;
+    font-size: large;
+}
+
+/** SKILLS HEADER **/
+.header0 {
+    position: absolute;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    top: 250px;
+    left: 250px;
+}
+
+.header1 {
+    position: absolute;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    top: 530px;
+    left: 250px;
+}
+
+/** EXAMPLE OF ANDREI'S WORK **/
+.pub1 {
+    position: absolute;
+    top: 600px;
+    left: 300px;
+    width: 400px;
+    box-shadow: 0 15px 20px black;
+}
+
+.pub2 {
+    position: absolute;
+    top: 600px;
+    left: 700px;
+    width: 400px;
+    box-shadow: 0 15px 20px black;
+}
+
+.pub3 {
+    position: absolute;
+    top: 600px;
+    left: 1100px;
+    width: 400px;
+    box-shadow: 0 15px 20px black;
+}
+
+/** JJRON'S SKILLS **/
+.editing-pad4 {
+    position: absolute;
+    z-index: 1;
+    top: 1200px;
+    left: 200px;
+    width: 500px;
+    padding: 15px;
+    background: linear-gradient(
+        260deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 20px;
+    box-shadow: 0 15px 30px black;
+
+}
+
+.badminton-jjron4 {
+    float: left;
+    width: 100px;
+    padding-bottom: 17px;
+}
+
+.badminton-header4 {
+    color: white;
+    padding-bottom: 10px;
+}
+
+.badminton-par4 {
+    color: white;
+    font-family: monospace;
+    font-size: large;
+}
+
+/** JJRON'S SKILLS **/
+.editing-pad5 {
+    position: absolute;
+    z-index: 0;
+    top: 1200px;
+    left: 600px;
+    width: 500px;
+    padding: 15px;
+    background: linear-gradient(
+        260deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 20px;
+    box-shadow: 0 15px 20px black;
+
+}
+
+.editing-pad5:hover {
+    position: absolute;
+    left: 700px;
+    transition: ease-out 0.5s;
+    
+}
+
+.guitar-jjron5 {
+    float: left;
+    width: 100px;
+    padding-bottom: 2px;
+}
+
+.guitar-header5 {
+    color: white;
+}
+
+.guitar-par5 {
+    color: white;
+    font-family: monospace;
+    font-size: large;
+}
+
+/** JJRON'S SKILLS **/
+.editing-pad6 {
+    position: absolute;
+    z-index: -1;
+    top: 1200px;
+    left: 997px;
+    width: 600px;
+    padding: 15px;
+    background: linear-gradient(
+        260deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-radius: 20px;
+    box-shadow: 0 15px 20px black;
+
+}
+
+.editing-pad6:hover {
+    position: absolute;
+    left: 1100px;
+    transition: ease-out 0.5s;
+    
+}
+
+.biking-jjron6 {
+    float: left;
+    width: 100px;
+}
+
+.biking-header6 {
+    color: white;
+}
+
+.biking-par6 {
+    color: white;
+    font-family: monospace;
+    font-size: large;
+}
+
+/** EXAMPLE OF JJRON'S SKILLS **/
+.skills1 {
+    position: absolute;
+    top: 1550px;
+    left: 300px;
+    width: 400px;
+    box-shadow: 0 15px 20px black;
+}
+
+.skills2 {
+    position: absolute;
+    top: 1550px;
+    left: 700px;
+    width: 400px;
+    box-shadow: 0 15px 20px black;
+}
+
+.skills3 {
+    position: absolute;
+    top: 1550px;
+    left: 1100px;
+    width: 400px;
+    box-shadow: 0 15px 20px black;
+}
+
+/** SKILLS HEADER **/
+.header2 {
+    position: absolute;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    top: 1150px;
+    left: 250px;
+}
+
+.header3 {
+    position: absolute;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    top: 1470px;
+    left: 250px;
+}
+
+/** SOCIAL MEDIA LINKS **/
+.facebook-link {
+    position: absolute;
+    margin-top: 1965px;
+    margin-left: 990px;
+    opacity: 90%;
+}
+
+.facebook-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.instagram-link {
+    position: absolute;
+    margin-top: 1965px;
+    margin-left: 1030px;
+    opacity: 90%;
+}
+
+.instagram-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.gmail-link {
+    position: absolute;
+    margin-top: 1963px;
+    margin-left: 1065px;
+    opacity: 90%;
+}
+
+.gmail-link:hover {
+    width: 50px;
+    height: 35px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+</style>
+<body>
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="verundo.png" alt="Website Logo">
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link active">ABOUT</a></li>
+                <li><a href="hobby.html" class="nav-link">HOBBY</a></li>
+                <li><a href="goal.html" class="nav-link">GOAL</a></li>
+                <li><a href="skills.html" class="nav-link">SKILLS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <!-- SHAPE -->
+    <div class="shape"></div>
+
+    <!-- SKILLS HEADER -->
+    <div class="h">
+        <h1 class="header0">ANDREI'S SKILLS</h1>
+    </div>
+
+    <div class="h">
+        <h1 class="header1">EXAMPLE OF HIS WORK</h1>
+    </div>
+
+    <!-- ANDREI'S SKILLS -->
+    <div class="editing-pad1">
+        <img src="editing.png" class="editing-andrei1">
+        <h2 class="editing-header1">VIDEO EDITING</h2>
+        <p class="editing-par1">I enjoy editing videos and making them more interesting. I can add music, effects, and transitions to make a video look better.</p>
+    </div>
+
+    <div class="editing-pad2">
+        <img src="photo.png" class="photo-andrei2">
+        <h2 class="photo-header2">PHOTO EDITING</h2>
+        <p class="photo-par2">I can edit pictures, add effects, and improve their appearance. This skill helps me become more creative and express my ideas through pictures.</p>
+    </div>
+
+    <div class="editing-pad3">
+        <img src="collaboration.png" class="collaboration-andrei3">
+        <h2 class="collaboration-header3">COLLABORATION</h2>
+        <p class="collaboration-par3">I can work with other people, share my ideas, and listen to their opinions. I believe that working together is important because we can help each other and finish our tasks successfully.</p>
+    </div>
+
+    <!-- EXAMPLE OF ANDREI'S WORK -->
+    <div class="pad-pub1">
+        <img src="PUB (1).png" class="pub1">
+    </div>
+
+    <div class="pad-pub2">
+        <img src="PUB (2).png" class="pub2">
+    </div>
+
+    <div class="pad-pub3">
+        <img src="PUB (3).png" class="pub3">
+    </div>
+
+    <!-- SKILLS HEADER -->
+    <div class="h">
+        <h1 class="header2">JJRON'S SKILLS</h1>
+    </div>
+
+    <div class="h">
+        <h1 class="header3">EXAMPLE OF HIS SKILLS</h1>
+    </div>
+
+    <!-- JJRON'S SKILLS -->
+    <div class="editing-pad4">
+        <img src="badminton1.png" class="badminton-jjron4">
+        <h2 class="badminton-header4">BADMINTON</h2>
+        <p class="badminton-par4">I can play badminton and demonstrate good coordination, agility, and teamwork.</p>
+    </div>
+
+    <div class="editing-pad5">
+        <img src="guitar1.png" class="guitar-jjron5">
+        <h2 class="guitar-header5">PLAYING GUITAR</h2>
+        <p class="guitar-par5">I can play guitar and perform different songs using chords and strumming patterns.</p>
+    </div>
+
+    <div class="editing-pad6">
+        <img src="biking1.png" class="biking-jjron6">
+        <h2 class="biking-header6">BIKING</h2>
+        <p class="biking-par6">I can ride a bicycle with proper balance and control.</p>
+    </div>
+
+    <!-- EXAMPLE OF JJRON'S SKILLS -->
+    <div class="pad-skills1">
+        <img src="skills(1).jpg" class="skills1">
+    </div>
+
+    <div class="pad-skills2">
+        <img src="skills(2).jpg" class="skills2">
+    </div>
+
+    <div class="pad-skills3">
+        <img src="skills(3).jpg" class="skills3">
+    </div>
+
+    <!-- SOCIAL MEDIA LINKS -->
+    <div>
+      <a href="https://www.facebook.com/m1.unico9" target="_blank">
+      <img src="facebook.png" width="30" class="facebook-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://www.instagram.com/m1.unico9/?hl=en" target="_blank">
+      <img src="instagram.png" width="30" class="instagram-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
+      <img src="gmail.png" width="47" class="gmail-link">
+      </a>
+    </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Verundo. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

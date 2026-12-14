@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verundo</title>
+</head>
+<style>
+/* BODY 1*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY2*/
+body {
+    background: rgb(24, 24, 24);
+    animation: fadeIn 0.5s ease;
+}
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to {opacity: 1; }
+    }
+
+/* BOX OF NAV BAR*/
+.header {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 2px 10px; color: rgb(24, 24, 24);
+}
+
+/* MAIN NAVBAR */
+.navbar {
+    max-width: 1200px;
+    height: 80px;
+    margin: auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* IMAGE OF LOGO */
+.logo img {
+    width: 70px;
+    height: 70px;
+}
+
+/* NAV TEXT */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+/* NAV TEXT2 */
+.nav-link {
+    display: inline-block;
+    color: #e2e8f0;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+/* NAV TEXT TRANSITION */
+.nav-menu a:hover {
+    position: relative;
+    text-decoration: none;
+    color: rgb(0, 35, 99);
+
+    transition: all 0.5s ease-in-out;
+}
+
+/* SHAPE BESIDE TEXT */
+.shape {
+    top: 70px;
+    right: 8%;
+
+    width: 180px;
+    height: 700px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+        
+    position: absolute;
+    z-index: -1;
+    margin-left: 1100px;
+    box-shadow: 0 10px 20px rgb(0, 0, 0);
+}
+
+/* FOOTER UNDER CONTENTS */
+.footer {
+    border-top: 1px solid #1e3a8a;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    margin-top: 328px;
+    
+}
+
+/* FOOTER TEXT */
+.footer p {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* INFO TEXT */
+p {
+    color: #ffffff;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 400px;
+    margin-right: 600px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/** ABOUT US PADD1 **/
+.about-us1 {
+    width: 800px;
+    height: 300px;
+    border-radius: 10px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 15px;
+    margin-top: 285px;
+    margin-left: 200px;
+    box-shadow: 0 15px 20px;
+    z-index: 1;
+    
+}
+
+.par-about1 {
+    color: white;
+    font-family: monospace;
+    font-size: larger;
+    opacity: 100%;
+    
+}
+
+.andrei-about1 {
+    position: absolute;
+    top: 140px;
+    left: 200px;
+    z-index: -1;
+    filter: drop-shadow(0 10px 20px black);
+}
+
+.header-about1 {
+    position: absolute;
+    font-family: monospace;
+    font-size: xx-large;
+    font-weight: bolder;
+    color: white;
+    top: 330px;
+    left: 660px;
+}
+
+/** ABOUT US PADD2 **/
+.about-us2 {
+    width: 800px;
+    border-radius: 10px;
+    background: linear-gradient(
+        360deg,
+        #172554,
+        #1e3a8a,
+        #2563eb
+    );
+
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 700px;
+    box-shadow: 0 15px 20px;
+}
+
+.par-about2 {
+    color: white;
+    font-family: monospace;
+    font-size: larger;
+    opacity: 100%;
+}
+
+.jjron-about2 {
+    position: absolute;
+    top: 370px;
+    left: 1510px;
+    z-index: -1;
+    filter: drop-shadow(0 10px 20px black);
+}
+
+.header-about2 {
+    position: absolute;
+    font-family: monospace;
+    font-size: xx-large;
+    font-weight: bolder;
+    color: white;
+    top: 620px;
+    left: 1300px;
+}
+
+/** ABOUT US HEADER **/
+.aboutus-header1 {
+    position: absolute;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 600%;
+    top: 100px;
+    right: 1110px;
+}
+
+.aboutus-header2 {
+    position: absolute;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 600%;
+    top: 100px;
+    right: 970px;
+}
+
+/** SOCIAL MEDIA LINK **/
+.facebook-link {
+    position: absolute;
+    margin-top: 85px;
+    margin-left: 60px;
+    opacity: 90%;
+}
+
+.facebook-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.instagram-link {
+    position: absolute;
+    margin-top: 85px;
+    margin-left: 100px;
+    opacity: 90%;
+}
+
+.instagram-link:hover {
+    width: 33px;
+    height: 33px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+
+.gmail-link {
+    position: absolute;
+    margin-top: 83px;
+    margin-left: 135px;
+    opacity: 90%;
+}
+
+.gmail-link:hover {
+    width: 50px;
+    height: 35px;
+    box-shadow: 0 5px 20px black;
+    cursor: pointer;
+}
+</style>
+<body>
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="verundo.png" alt="Website Logo">
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link active">ABOUT</a></li>
+                <li><a href="hobby.html" class="nav-link">HOBBY</a></li>
+                <li><a href="goal.html" class="nav-link">GOAL</a></li>
+                <li><a href="skills.html" class="nav-link">SKILLS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- SHAPE -->
+    <div class="shape"></div>
+
+    <!-- ANDREI'S ABOUT US -->
+    <div class="about-us1">
+        <div class="par-about1">I am 18 years old, and I live in Zapote 3, Bacoor, Cavite. There are five members in our family. My mother's name is Marijane Segismundo, and my father's name is Noe Segismundo. I also have two older brothers named John Paul Segismundo and John Mark Segismundo.
+            <br>
+            <br>
+            I am happy to have a family that loves and supports me. I started my elementary education at Longos Elementary School, where I learned many things and made new friends. After finishing elementary school, I studied at General Emilio Aguinaldo National High School (GEANHS) from Grade 7 to Grade 10. During those years, I had many experiences and learned how to get along with other people. Today, I am studying at Five-Star Standard College (FSSC) as a Grade 12 student under the ICT (Information and Communications Technology) strand.
+            <br>
+            <br>
+             I am learning more about computers, technology, and other skills that can help me in the future. As a student, I enjoy learning new things and improving my skills.
+    </div> 
+
+    <div class="andrei-about1">
+        <img src="verundo_andrei2.png" alt="no bg andrei" width="200px" height="auto">
+    </div>
+
+    <div class="header-about1">JOHN ANDREI SEGISMUNDO</div>
+    
+    <!-- JJRON'S ABOUT US -->
+    <div class="about-us2">
+        <div class="par-about2">I am a Senior High School student taking the Information and Communications Technology (ICT) strand at Five Star Standard College. I consider myself a person who is still learning, discovering new things, and developing my skills as I grow.
+            <br>
+            <br>
+        My dream is to become successful in life, finish my studies, and build a better future for myself and my family. I know that achieving my goals will require patience, dedication, and hard work.   
+            <br>
+            <br>
+        This is my story so far. I may not have everything figured out yet, but I believe that I still have many opportunities ahead of me. I want to keep learning, improving, and becoming a better version of myself.
+    </div>
+
+    <div class="jjron-about2">
+        <img src="verundo_jjron2.png" alt="no bg jjron" width="200px" height="auto">
+    </div>
+
+    <div class="header-about2">JJRON VERUNQUE</div>
+    
+    <!-- HEADER ABOUT US -->
+    <div class="aboutus-header1">ABOUT</div>
+    <div class="aboutus-header2">US</div>
+
+    <!-- SOCIAL MEDIA LINK -->
+    <div>
+      <a href="https://www.facebook.com/Johnandrei241" target="_blank">
+      <img src="facebook.png" width="30" class="facebook-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://www.instagram.com/dreiii_.1/" target="_blank">
+      <img src="instagram.png" width="30" class="instagram-link">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
+      <img src="gmail.png" width="47" class="gmail-link">
+      </a>
+    </div>
+    
+    </main>
+        <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Verundo. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
